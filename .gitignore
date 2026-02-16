@@ -1,0 +1,20 @@
+# Secretos y llaves (¡LO MÁS IMPORTANTE!)
+.env
+
+# Entorno virtual (no queremos subir megas de librerías)
+.venv/
+tars_env/
+env/
+venv/
+.venv
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Carpetas de VS Code
+.vscode/
+
+# Bases de datos locales
+*.sqlite3
+tars/data/
