@@ -56,7 +56,7 @@ def hablar_tars(mensaje, humor=70, honestidad=100):
                 {"role": "user", "content": mensaje},
             ],
             # Usamos Llama-3-70b por ser el modelo más inteligente disponible gratis en Groq
-            model="llama3-70b-8192", 
+            model="llama-3.3-70b-versatile", 
             # Temperature 0.7: Da un equilibrio entre ser coherente y creativo con el sarcasmo
             temperature=0.7,
             # Evitamos que se extienda demasiado en las respuestas
